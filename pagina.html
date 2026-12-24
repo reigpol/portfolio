@@ -41,7 +41,6 @@
       <div class="years" aria-hidden="true"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
       <ul>
         <li><a class="pink" style="grid-column:1/3" href="#sage"><span>Sage<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14 y 15</span></a></li>
-        <li><a class="grey" style="grid-column:1/2" href="#otras"><span>Otro programa<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</span></a></li>
         <li><a class="green" style="grid-column:2/3" href="#excel"><span>Excel<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</span></a></li>
         <li><a class="coral" style="grid-column:2/3" href="#daf"><span>Dafwin<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</span></a></li>
         <li><a class="grey" style="grid-column:2/4" href="#otras"><span>Odoo 8<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</span></a></li>
@@ -184,7 +183,6 @@
     </article>
     <div class="two" id="otras">
       <article><h3>Odoo 8<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</h3><p class="when">2022 - 2023</p><p>Desarrollé el paso de los contactos de tres empresas del mismo cliente a una sola. Si un dato fallaba, el contacto entero se quedaba fuera: revisé esos fallos, como provincias que faltaban, y repetí la carga.</p></article>
-      <article><h3>Otro programa<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</h3><p class="when">2021</p><p>Creé los módulos que cargan desde CSV los pedidos de compra, sus líneas y las facturas. Primero entra cada pedido y después sus líneas, los productos que lleva.</p></article>
     </div>
   </section>
 
@@ -229,14 +227,12 @@
       <li><h3 class="wire both"><span>B2Brouter</span><span class="line"><small>API REST</small></span><span class="vh"> intercambia datos con </span><span>Odoo</span></h3><p>Un servicio de factura electrónica. Desarrollé el envío: Odoo prepara la factura en XML o JSON, la envía y consulta las emitidas. También trabajé en la recepción, que descarga en Odoo cada factura recibida y se puso en marcha.</p></li>
       <li><h3 class="wire in"><span>Magento</span><span class="line"><small>FastAPI</small></span><span class="vh"> envía datos a </span><span>Odoo</span></h3><p>Las tiendas en línea de tres marcas. Definí con su proveedor qué datos envían a Odoo los formularios comerciales y de asistencia, y qué responde Odoo. También cómo evitar duplicados: cada solicitud debe llevar un identificador y, si se repite, Odoo debe devolver el resultado anterior.</p></li>
     </ul>
-    <p class="also"><strong>También:</strong> Clorian, un programa de venta de entradas, con ficheros CSV de pedidos y facturas.</p>
   </section>
 
   <section class="more" id="proyectos" aria-labelledby="t-mas">
     <h2 id="t-mas">Otros trabajos</h2>
     <div>
       <article><h3>Gestor de instancias de Odoo</h3><p>Una entidad sin ánimo de lucro tiene varias instancias, es decir, varias instalaciones de Odoo. Creé un módulo de Odoo para actualizarlas, hacer copias y controlar sus licencias desde un solo sitio, también varias a la vez. El módulo pide las tareas a Jenkins, el programa que las ejecuta. La parte de Jenkins no la hice yo. Se puso en marcha. Es el cliente al que más tiempo he dedicado: más de 3.000 horas desde 2021.</p></article>
-      <article><h3>Facturas con IA y n8n</h3><p>Un módulo de Odoo que lee con IA las facturas de proveedor en PDF y las compara con los albaranes de compra. Está preparado para conectarse por n8n, una herramienta de automatización. Yo no lo programé: preparé el entorno de pruebas, encontré un fallo de instalación, y validé y aprobé cuatro mejoras de un compañero, como la adaptación a Odoo 18.</p></article>
       <article><h3>Tienda y TPV</h3><p>El TPV es la caja de la tienda. El cliente quería teclear en ella el precio final, con impuestos incluidos. Modifiqué el TPV de Odoo 18 con JavaScript: al teclear el precio final, calcula solo el precio sin impuestos, y lo mantiene aunque cambie la cantidad. La configuración de impuestos de Odoo no se toca. Se puso en marcha.</p></article>
     </div>
   </section>

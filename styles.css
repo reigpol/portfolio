@@ -161,14 +161,15 @@ details .notes{padding-top:1rem}
   .chart li a{padding-inline:1rem;font-size:1.125rem}
   .case dl{grid-template-columns:repeat(3,1fr);gap:2.5rem}
   .notes{grid-template-columns:1fr 1fr;gap:1.25rem 3rem}
-  .two,.method ol,.links ul{grid-template-columns:1fr 1fr;column-gap:clamp(2.5rem,6vw,6rem)}
+  .method ol,.links ul{grid-template-columns:1fr 1fr;column-gap:clamp(2.5rem,6vw,6rem)}
 }
 @media (min-width:1000px){
   .case{grid-template-columns:1fr 1.15fr;gap:2.25rem clamp(3rem,6vw,6rem)}
   .case>header,.case>dl,.case>details,.case>.notes{grid-column:1/-1}
   .case figure{grid-column:2;grid-row:2}
   .story{grid-column:1;grid-row:2;align-self:center}
-  .method ol,.more>div{grid-template-columns:repeat(3,1fr);gap:3rem 3.5rem}
+  .method ol{grid-template-columns:repeat(3,1fr);gap:3rem 3.5rem}
+  .more>div{grid-template-columns:1fr 1fr;gap:3rem 3.5rem}
   .path-grid{grid-template-columns:1fr 1fr;gap:6rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chart li a{transition:none}}

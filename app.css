@@ -322,7 +322,7 @@ footer{padding:0 var(--gutter) 2rem;color:var(--soft);font-size:.875rem}
 }
 @media (min-width:1000px){
   .launcher ul{grid-template-columns:repeat(3,1fr)}
-  .steps,.works{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
 }
 @media (min-width:1150px){
   .record{grid-template-columns:minmax(0,1fr) 24rem}
