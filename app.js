@@ -6,7 +6,7 @@
   var menus = {
     migraciones: ['Migraciones', [['migraciones', 'Proyectos'], ['metodo', 'Cómo trabajo']]],
     integraciones: ['Integraciones', []],
-    educacion: ['Educación', []],
+    educacion: ['Plataforma educativa', []],
     trabajos: ['Otros trabajos', []],
     'sobre-mi': ['Sobre mí', []],
     contacto: ['Contacto', []]
@@ -300,7 +300,7 @@
     });
   })($('[data-demo=gestor]'));
 
-  /* Educación: plaza a nombre del alumno */
+  /* Plataforma educativa: plaza a nombre del alumno */
   (function (d) {
     $('select', d).addEventListener('change', function (e) {
       var n = e.target.value;
