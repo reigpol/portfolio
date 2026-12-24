@@ -225,7 +225,7 @@ figcaption{font-size:.9375rem;margin-top:.5rem}
 .draw text[fill="#fff"],.draw .w{fill:#fff}
 .draw text[fill="#71639e"]{fill:#574c7d}
 .draw text[fill="#b3261e"]{fill:#b3261e}
-#odoo8{--fig:var(--blue)}#zendesk{--fig:#f7e3a6}#excel{--fig:#cdeac9}#daf{--fig:#fbd6cd}#contaplus{--fig:#cfe8f8}#sage{--fig:#ecd6f3}#educacion{--fig:#3d3a50}#gestor{--fig:#c3e6ea}
+#odoo8{--fig:var(--blue)}#zendesk{--fig:#f7e3a6}#excel{--fig:#cdeac9}#daf{--fig:#fbd6cd}#sage{--fig:#ecd6f3}#educacion{--fig:#3d3a50}#gestor{--fig:#c3e6ea}
 #odoo8 figure,#educacion figure{color:#fff}
 #odoo8 .draw .h{fill:#fff}
 .tabs::-webkit-scrollbar{display:none}

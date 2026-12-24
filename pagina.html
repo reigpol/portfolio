@@ -42,7 +42,6 @@
       <ul>
         <li><a class="pink" style="grid-column:1/3" href="#sage"><span>Sage<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14 y 15</span></a></li>
         <li><a class="grey" style="grid-column:1/2" href="#otras"><span>Otro programa<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</span></a></li>
-        <li><a class="sky" style="grid-column:1/5" href="#contaplus"><span>ContaPlus<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</span></a></li>
         <li><a class="green" style="grid-column:2/3" href="#excel"><span>Excel<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</span></a></li>
         <li><a class="coral" style="grid-column:2/3" href="#daf"><span>Dafwin<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</span></a></li>
         <li><a class="grey" style="grid-column:2/4" href="#otras"><span>Odoo 8<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</span></a></li>
@@ -156,32 +155,6 @@
         </ul>
       </details>
     </article>
-    <article class="case sky" id="contaplus">
-      <header><h3>ContaPlus<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</h3><p class="when">2021 - 2024</p></header>
-      <figure><svg class="draw" viewBox="0 32 640 404" role="img" aria-label="Softrac envía un código por cada abonado y en su ficha de Odoo hay un campo nuevo para guardarlo">
-<text class="h" x="30" y="64">Softrac</text><text class="h" x="330" y="64">Ficha en Odoo</text>
-<path d="M130 120l84 32v66c0 58-38 96-84 116-46-20-84-58-84-116v-66z" fill="#212529"/><path d="M98 226l24 25 42-48" fill="none" stroke="#f6c84c" stroke-width="13"/>
-<rect x="330" y="96" width="286" height="330" rx="10" fill="#fff"/><circle cx="386" cy="152" r="30" fill="#93c9e8"/><path d="M434 140h140M434 166h90" stroke="#212529" stroke-width="9"/>
-<path d="M356 208h234M356 278h234" stroke="#c9ced8" stroke-width="3"/><text x="356" y="254">NIF</text><path d="M430 245h150" stroke="#212529" stroke-width="9"/>
-<rect x="346" y="304" width="254" height="96" rx="8" fill="#71639e"/><text x="370" y="362" fill="#fff">Código nuevo</text>
-<path d="M130 334v18h196m-16-16l16 16-16 16" fill="none" stroke="#71639e" stroke-width="9"/><text x="142" y="396">su código</text></svg><figcaption>El campo que añadí para lo que envía Softrac.</figcaption></figure>
-      <div class="story">
-        <h4>El problema</h4><p>Una empresa de seguridad dejaba ContaPlus, pero seguía con Softrac, su programa de alarmas. Softrac marca a cada abonado con códigos, por ejemplo si la factura va a otra persona, y Odoo tenía que guardarlos.</p>
-        <h4>Cómo lo resolví</h4><p class="how">Creé un campo para esos códigos en la ficha del abonado y modifiqué la entrada de abonados para que los procese. También cambié la de tarifas, que llegaban en un formato nuevo.</p>
-      </div>
-      <dl>
-        <div><dt>Qué había que mover</dt><dd>La contabilidad de ContaPlus. Además, conectar Odoo con Softrac.</dd></div>
-        <div><dt>Con qué lo hice</dt><dd>Contabilidad: CSV e importador en Python. Softrac: API XML-RPC.</dd></div>
-        <div><dt>Cómo se comprobó</dt><dd>En una base de pruebas, con el equipo y el responsable técnico de Softrac.</dd></div>
-      </dl>
-      <details><summary>Más detalle</summary>
-        <ul class="notes">
-        <li><strong>El NIF y el IVA</strong> daban problemas. Al NIF le quité guiones y espacios. El código de IVA llegaba como número y Odoo lo trataba como texto: localicé el fallo y lo corrigió el equipo.</li>
-        <li><strong>Los errores</strong> de la sincronización quedan guardados en un módulo que desarrollé, para poder investigarlos.</li>
-        <li><strong>La contabilidad</strong> se cargó con un importador que ya existía. Lo cambié para que todos los códigos de cuenta quedaran con siete cifras.</li>
-        </ul>
-      </details>
-    </article>
     <article class="case pink" id="sage">
       <header><h3>Sage<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14 y 15</h3><p class="when">2021 - 2022</p></header>
       <figure><svg class="draw" viewBox="0 84 640 392" role="img" aria-label="Una balanza inclinada: el debe suma 350 y el haber 305, así que el asiento queda en borrador">
@@ -256,7 +229,7 @@
       <li><h3 class="wire both"><span>B2Brouter</span><span class="line"><small>API REST</small></span><span class="vh"> intercambia datos con </span><span>Odoo</span></h3><p>Un servicio de factura electrónica. Desarrollé el envío: Odoo prepara la factura en XML o JSON, la envía y consulta las emitidas. También trabajé en la recepción, que descarga en Odoo cada factura recibida y se puso en marcha.</p></li>
       <li><h3 class="wire in"><span>Magento</span><span class="line"><small>FastAPI</small></span><span class="vh"> envía datos a </span><span>Odoo</span></h3><p>Las tiendas en línea de tres marcas. Definí con su proveedor qué datos envían a Odoo los formularios comerciales y de asistencia, y qué responde Odoo. También cómo evitar duplicados: cada solicitud debe llevar un identificador y, si se repite, Odoo debe devolver el resultado anterior.</p></li>
     </ul>
-    <p class="also"><strong>También:</strong> Softrac, el programa de alarmas, por XML-RPC. Clorian, con ficheros CSV de pedidos y facturas.</p>
+    <p class="also"><strong>También:</strong> Clorian, un programa de venta de entradas, con ficheros CSV de pedidos y facturas.</p>
   </section>
 
   <section class="more" id="proyectos" aria-labelledby="t-mas">
@@ -274,7 +247,7 @@
       <div>
         <p class="job"><strong>QubiQ, Barcelona. Desde junio de 2021</strong><br>Ingeniero de software. Tech Lead del equipo durante 2 años y 9 meses.</p>
         <dl class="years">
-          <dt>2021 - 2022</dt><dd>Migraciones desde Sage, ContaPlus, Dafwin y Excel, y el portal de la entidad educativa.</dd>
+          <dt>2021 - 2022</dt><dd>Migraciones desde Sage, Dafwin y Excel, y el portal de la entidad educativa.</dd>
           <dt>2023</dt><dd>Factura electrónica, modelos fiscales españoles y módulos de la comunidad OCA.</dd>
           <dt>2024</dt><dd>Comienzo de la migración de Odoo 8 a 17, servicios con FastAPI y gestor de instancias de Odoo.</dd>
           <dt>2025 - 2026</dt><dd>Migración de Zendesk, integración con Avant Manager y módulo para el TPV. También análisis, estimaciones y trato directo con clientes, y en un proyecto de integración fui el responsable técnico ante el cliente.</dd>
