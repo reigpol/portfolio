@@ -1,0 +1,10 @@
+Iconos de Odoo Community 18.0
+Copyright (c) Odoo S.A.
+Licencia: GNU LGPL v3 (texto completo en LICENSE.txt)
+Origen: https://github.com/odoo/odoo/tree/18.0/addons
+
+Los archivos SVG de esta carpeta son copias sin modificar de
+addons/<módulo>/static/description/icon.svg, donde <módulo> es el nombre del archivo:
+stock, utm, website_slides, project, contacts y mail.
+
+Odoo es una marca de Odoo S.A. Esta web no es de Odoo S.A. ni tiene relación con ella.

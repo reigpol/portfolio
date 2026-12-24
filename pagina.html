@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pol Reig Plazas | Desarrollador Odoo en Barcelona</title>
+<meta name="description" content="Desarrollador y Tech Lead de Odoo en Barcelona. Migraciones desde Zendesk, Sage, Excel y versiones antiguas de Odoo, módulos a medida e integraciones.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Pol Reig Plazas | Desarrollador Odoo en Barcelona">
+<meta property="og:description" content="Migraciones a Odoo explicadas una a una: qué había que mover, qué falló y qué hice yo.">
+<meta property="og:url" content="https://www.polreig.com/">
+<meta property="og:image" content="https://www.polreig.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.polreig.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/funnel-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#migraciones">Ir a las migraciones</a>
+
+<header class="hero">
+  <nav aria-label="Secciones"><a href="#migraciones">Migraciones</a><a href="#educacion">Educación</a><a href="#integraciones">Integraciones</a><a href="#trayectoria">Trayectoria</a><a href="#contacto">Contacto</a><a href="index.html">Versión interactiva</a></nav>
+  <div class="cover">
+    <h1>Pol Reig Plazas</h1>
+    <img src="pol-reig.jpg" width="1000" height="1250" alt="Pol Reig Plazas, sonriendo, en una terraza con tejados y campo al fondo" fetchpriority="high">
+    <div class="hello">
+      <p class="big">Soy desarrollador de Odoo en Barcelona. Llevo más de cinco años haciendo migraciones, módulos a medida e integraciones, con Python, PostgreSQL y JavaScript.</p>
+      <p>Trabajo en QubiQ, una empresa que implanta Odoo, el programa de gestión, en otras empresas. He sido Tech Lead del equipo durante 2 años y 9 meses.</p>
+      <p class="reach"><a class="btn" href="mailto:polreigdev@gmail.com">Escríbeme</a><a href="https://www.linkedin.com/in/pol-reig-plazas-30020a20a">LinkedIn</a><a href="https://github.com/reigpol">GitHub</a></p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="time" aria-labelledby="t-time">
+    <h2 id="t-time">Mis migraciones a Odoo, año a año</h2>
+    <div class="chart">
+      <div class="years" aria-hidden="true"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+      <ul>
+        <li><a class="pink" style="grid-column:1/3" href="#sage"><span>Sage<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14 y 15</span></a></li>
+        <li><a class="grey" style="grid-column:1/2" href="#otras"><span>Otro programa<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</span></a></li>
+        <li><a class="sky" style="grid-column:1/5" href="#contaplus"><span>ContaPlus<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</span></a></li>
+        <li><a class="green" style="grid-column:2/3" href="#excel"><span>Excel<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</span></a></li>
+        <li><a class="coral" style="grid-column:2/3" href="#daf"><span>Dafwin<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</span></a></li>
+        <li><a class="grey" style="grid-column:2/4" href="#otras"><span>Odoo 8<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</span></a></li>
+        <li><a class="blue" style="grid-column:4/7" href="#odoo8"><span>Odoo 8<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 17</span></a></li>
+        <li><a class="yellow end" style="grid-column:5/7" href="#zendesk"><span>Zendesk<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 18</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="migraciones" aria-labelledby="t-mig">
+    <div class="opening">
+      <h2 id="t-mig">Qué falló y cómo lo resolví</h2>
+      <p>"El cliente" es siempre la empresa que contrató a QubiQ para pasar a Odoo. Si algo lo hizo un compañero o el equipo, lo digo.</p>
+    </div>
+    <article class="case blue" id="odoo8">
+      <header><h3>Odoo 8<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 17</h3><p class="when">2024 - 2026</p></header>
+      <figure><svg class="draw" viewBox="0 28 640 374" role="img" aria-label="Dos campos de Odoo 8, advantages y notes, se unen en uno solo en Odoo 17">
+<text class="h" x="40" y="60">Odoo 8</text><text class="h" x="400" y="60">Odoo 17</text>
+<path d="M240 165C330 165 310 215 400 215M240 335C330 335 310 285 400 285" fill="none" stroke="#fff" stroke-width="10"/>
+<rect x="40" y="110" width="200" height="110" rx="10" fill="#f6c84c"/><text x="140" y="174" text-anchor="middle">advantages</text>
+<rect x="40" y="280" width="200" height="110" rx="10" fill="#efb4cb"/><text x="140" y="344" text-anchor="middle">notes</text>
+<path d="M410 140h180a10 10 0 0 1 10 10v100H400V150a10 10 0 0 1 10-10z" fill="#f6c84c"/><path d="M400 250h200v100a10 10 0 0 1-10 10H410a10 10 0 0 1-10-10z" fill="#efb4cb"/><text x="500" y="259" text-anchor="middle">notes</text></svg><figcaption>En el contrato de cada trabajador, dos campos pasan a ser uno.</figcaption></figure>
+      <div class="story">
+        <h4>El problema</h4><p>El cliente ya usaba Odoo, pero una versión muy antigua. Entre una y otra, muchos datos cambian de sitio y no basta con copiarlos.</p>
+        <h4>Cómo lo resolví</h4><p class="how">Creé la primera versión funcional de los scripts que leen Odoo 8, pasan cada dato a su campo nuevo y lo cargan en Odoo 17. Después desarrollé casi toda la migración.</p>
+      </div>
+      <dl>
+        <div><dt>Qué había que mover</dt><dd>Contactos, contabilidad, productos, inventario y recursos humanos.</dd></div>
+        <div><dt>Con qué lo hice</dt><dd>Scripts en Python con pandas, XML-RPC y odoorpc, y SQL para ajustes y comprobaciones.</dd></div>
+        <div><dt>Cómo se comprobó</dt><dd>Comparando registros de las dos versiones y con los ficheros de diferencias que enviaba el cliente. Le dediqué más de 900 horas.</dd></div>
+      </dl>
+      <details><summary>Más detalle</summary>
+        <ul class="notes">
+        <li><strong>Los identificadores</strong> cambian: el mismo registro tiene un número en Odoo 8 y otro en Odoo 17. Guardé qué número corresponde a cuál, para que los registros siguieran enlazados.</li>
+        <li><strong>El orden</strong> importa, porque no se puede enlazar algo que aún no existe. Decidí qué se cargaba antes y qué después; las familias de producto o los vehículos necesitaron una segunda carga para completar los enlaces.</li>
+        <li><strong>Los duplicados</strong> eran referencias de marca y fabricante. Estaban corregidas en Odoo 8, pero la carga seguía fallando porque en el Odoo 17 de pruebas quedaban las repetidas de una carga anterior. Las borré, repetí la carga y funcionó.</li>
+        </ul>
+      </details>
+    </article>
+    <article class="case yellow" id="zendesk">
+      <header><h3>Zendesk<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 18</h3><p class="when">2025 - 2026</p></header>
+      <figure><svg class="draw" viewBox="0 50 640 394" role="img" aria-label="Los tickets salen de Zendesk de 25 en 25, pasan por una tabla intermedia y llegan al Helpdesk de Odoo">
+<text class="h" x="30" y="84">Zendesk</text><text class="h" x="250" y="84">Tabla</text><text class="h" x="440" y="84">Helpdesk</text><path d="M30 120h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M61 120h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M92 120h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M123 120h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M154 120h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M30 151h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M61 151h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M92 151h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M123 151h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M154 151h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M30 182h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M61 182h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M92 182h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M123 182h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M154 182h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M30 213h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M61 213h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M92 213h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M123 213h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M154 213h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M30 244h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M61 244h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M92 244h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M123 244h23v17h-13l-6 7v-7h-4z" fill="#212529"/><path d="M154 244h23v17h-13l-6 7v-7h-4z" fill="#212529"/>
+<path d="M196 195h40m-13-13l13 13-13 13" fill="none" stroke="#212529" stroke-width="7"/>
+<rect x="253" y="123" width="124" height="146" rx="10" fill="none" stroke="#212529" stroke-width="5" stroke-dasharray="11 9"/><path d="M277 160h76M277 196h76M277 232h76" stroke="#212529" stroke-width="8"/>
+<path d="M390 195h34m-13-13l13 13-13 13" fill="none" stroke="#71639e" stroke-width="9"/>
+<rect x="440" y="110" width="176" height="230" rx="10" fill="#fff"/><path d="M458 130h112v44h-88l-14 14v-14h-10z" fill="#f6c84c"/><path d="M598 202H486v44h88l14 14v-14h10z" fill="#71639e"/><path d="M458 276h112v40h-112z" fill="#f6c84c"/>
+<text x="30" y="318" fill="#71639e">de 25 en 25</text>
+<path d="M30 375v16h347v-16" fill="none" stroke="#212529" stroke-width="5"/><text x="203" y="430" text-anchor="middle">el módulo gratuito</text>
+<path d="M392 375v16h224v-16" fill="none" stroke="#71639e" stroke-width="7"/><text x="504" y="430" text-anchor="middle" fill="#71639e">mi desarrollo</text></svg><figcaption>El camino de cada ticket.</figcaption></figure>
+      <div class="story">
+        <h4>El problema</h4><p>El cliente quería dejar Zendesk y atender desde Helpdesk, la aplicación de Odoo para lo mismo, sin perder su histórico. Había un módulo gratuito, pero solo descargaba algunos datos y los dejaba en una tabla aparte.</p>
+        <h4>Cómo lo resolví</h4><p class="how">Pasé ese módulo a Odoo 18 y desarrollé lo que le faltaba: crear cada ticket en el Helpdesk, con toda su conversación.</p>
+      </div>
+      <dl>
+        <div><dt>Qué había que mover</dt><dd>Las consultas de sus clientes, o tickets, con conversación, responsable, fechas y estado.</dd></div>
+        <div><dt>Con qué lo hice</dt><dd>El módulo adaptado en Python, la API REST de Zendesk con requests y una cola de trabajos.</dd></div>
+        <div><dt>Cómo se comprobó</dt><dd>Con tickets con y sin responsable, con comentarios y en distintos estados. El cliente la dio por buena y se puso en marcha.</dd></div>
+      </dl>
+      <details><summary>Más detalle</summary>
+        <ul class="notes">
+        <li><strong>Los jobs</strong> son tareas en segundo plano. Importan los tickets de 25 en 25 mientras los usuarios siguen trabajando. Si Zendesk limita las peticiones, lo vuelven a intentar.</li>
+        <li><strong>Los campos</strong> que añadí conservan la fecha original, el responsable y los datos de cierre. Si un ticket no tenía responsable, se queda sin asignar.</li>
+        <li><strong>El chatter</strong>, el historial de cada ticket, muestra toda la información de los mensajes de Zendesk, con su autor.</li>
+        <li><strong>El remitente</strong> usaba a veces una dirección de correo distinta en cada mensaje. Añadí a la ficha del contacto sus dominios, lo que va detrás de la arroba. Así el ticket se asigna al contacto correcto y no se crean repetidos.</li>
+        </ul>
+      </details>
+    </article>
+    <article class="case green" id="excel">
+      <header><h3>Excel<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</h3><p class="when">2022</p></header>
+      <figure><svg class="draw" viewBox="0 32 640 392" role="img" aria-label="Antes había tareas sin responsable. Después, Medición tiene a Laura, Planos a Laura y a Iván, y Visita a Iván"><text class="h" x="250" y="64">Antes</text><text class="h" x="440" y="64">Después</text><rect x="30" y="96" width="580" height="96" rx="10" fill="#fff"/><text x="56" y="154">Medición</text><circle cx="300" cy="144" r="31" fill="none" stroke="#b3261e" stroke-width="5" stroke-dasharray="9 8"/><text x="300" y="154" text-anchor="middle" fill="#b3261e">?</text><circle cx="474" cy="144" r="33" fill="#f6c84c"/><text x="474" y="154" text-anchor="middle">L</text><rect x="30" y="208" width="580" height="96" rx="10" fill="#fff"/><text x="56" y="266">Planos</text><circle cx="300" cy="256" r="31" fill="none" stroke="#b3261e" stroke-width="5" stroke-dasharray="9 8"/><text x="300" y="266" text-anchor="middle" fill="#b3261e">?</text><circle cx="474" cy="256" r="33" fill="#f6c84c"/><text x="474" y="266" text-anchor="middle">L</text><circle cx="552" cy="256" r="33" fill="#71639e"/><text x="552" y="266" text-anchor="middle" fill="#fff">I</text><rect x="30" y="320" width="580" height="96" rx="10" fill="#fff"/><text x="56" y="378">Visita</text><circle cx="300" cy="368" r="33" fill="#71639e"/><text x="300" y="378" text-anchor="middle" fill="#fff">I</text><circle cx="474" cy="368" r="33" fill="#71639e"/><text x="474" y="378" text-anchor="middle" fill="#fff">I</text></svg><figcaption>Los responsables de cada tarea. Datos inventados.</figcaption></figure>
+      <div class="story">
+        <h4>El problema</h4><p>En las primeras pruebas había tareas sin nadie asignado y proyectos a nombre de otra persona.</p>
+        <h4>Cómo lo resolví</h4><p class="how">Preparé las plantillas que rellenó el cliente, adapté cuatro importadores y corregí el campo que guarda a los responsables.</p>
+      </div>
+      <dl>
+        <div><dt>Qué había que mover</dt><dd>Clientes, proveedores, proyectos y tareas de una ingeniería.</dd></div>
+        <div><dt>Con qué lo hice</dt><dd>Excel pasado a CSV y cuatro módulos de importación en Python, con el ORM de Odoo.</dd></div>
+        <div><dt>Cómo se comprobó</dt><dd>Comparando los responsables con el Excel original, en varias cargas de prueba. Después hice la carga definitiva.</dd></div>
+      </dl>
+      <details><summary>Más detalle</summary>
+        <ul class="notes">
+        <li><strong>Los responsables</strong> van en <code>user_id</code> en los proyectos. Las tareas pueden tener varios, así que añadí al importador el campo <code>user_ids</code> de Odoo.</li>
+        <li><strong>Los enlaces</strong> se hacen por referencia, un código propio de cada cliente, proyecto y tarea. Cada contacto lleva además la de su empresa.</li>
+        </ul>
+      </details>
+    </article>
+    <article class="case coral" id="daf">
+      <header><h3>Dafwin<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</h3><p class="when">2022</p></header>
+      <figure><svg class="draw" viewBox="0 32 640 424" role="img" aria-label="Las cuentas 40000125 y 40000138 chocan con seis cifras y se distinguen con siete">
+<text class="h" x="30" y="64">Original</text><text class="h" x="360" y="64">Con 6 cifras</text>
+<path d="M214 178C290 178 280 150 350 150M214 330C300 330 270 180 350 166" fill="none" stroke="#212529" stroke-width="7"/><path d="M214 178C300 178 280 326 350 326M214 330C290 330 280 408 350 408" fill="none" stroke="#fff" stroke-width="7"/>
+<rect x="30" y="138" width="184" height="80" rx="10" fill="#f6c84c"/><text class="m" x="122" y="188" text-anchor="middle">40000125</text>
+<rect x="30" y="290" width="184" height="80" rx="10" fill="#93c9e8"/><text class="m" x="122" y="340" text-anchor="middle">40000138</text>
+<g transform="rotate(-5 450 140)"><rect x="362" y="96" width="180" height="76" rx="10" fill="#f6c84c"/></g><g transform="rotate(4 460 160)"><rect x="372" y="118" width="180" height="76" rx="10" fill="#93c9e8"/><text class="m" x="462" y="166" text-anchor="middle">400001</text></g>
+<text class="h" x="360" y="268">Con 7</text>
+<rect x="360" y="290" width="184" height="72" rx="10" fill="#f6c84c"/><text class="m" x="452" y="336" text-anchor="middle">4000012</text><rect x="360" y="374" width="184" height="72" rx="10" fill="#93c9e8"/><text class="m" x="452" y="420" text-anchor="middle">4000013</text></svg><figcaption>Dos cuentas que chocan con seis cifras y no con siete. Códigos inventados.</figcaption></figure>
+      <div class="story">
+        <h4>El problema</h4><p>En contabilidad, cada cliente y proveedor tiene una cuenta con su código. Al acortar los códigos a seis cifras, algunas cuentas quedaban con el mismo y sus movimientos se mezclaban.</p>
+        <h4>Cómo lo resolví</h4><p class="how">Localicé las cinco cuentas afectadas y propuse al cliente dos salidas: usar siete cifras o dar un código propio a cada una.</p>
+      </div>
+      <dl>
+        <div><dt>Qué había que mover</dt><dd>Los contactos y la contabilidad de una empresa que antes trabajaba con otro programa, Dafwin.</dd></div>
+        <div><dt>Con qué lo hice</dt><dd>Excel pasado a CSV e importadores en Python que ya existían, con el ORM de Odoo.</dd></div>
+        <div><dt>Cómo se comprobó</dt><dd>Con el balance y los libros mayores del cliente. Cargué los apuntes como borrador, para que los revisara.</dd></div>
+      </dl>
+      <details><summary>Más detalle</summary>
+        <ul class="notes">
+        <li><strong>El contacto</strong> de cada movimiento no venía en el Excel. Expliqué al cliente que sin él no podría casar cada factura con su pago, y cargué los movimientos con su contacto.</li>
+        <li><strong>Los importadores</strong> ya existían y los reutilicé. Buscan cada contacto por su referencia y cada cuenta por su código.</li>
+        </ul>
+      </details>
+    </article>
+    <article class="case sky" id="contaplus">
+      <header><h3>ContaPlus<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</h3><p class="when">2021 - 2024</p></header>
+      <figure><svg class="draw" viewBox="0 32 640 404" role="img" aria-label="Softrac envía un código por cada abonado y en su ficha de Odoo hay un campo nuevo para guardarlo">
+<text class="h" x="30" y="64">Softrac</text><text class="h" x="330" y="64">Ficha en Odoo</text>
+<path d="M130 120l84 32v66c0 58-38 96-84 116-46-20-84-58-84-116v-66z" fill="#212529"/><path d="M98 226l24 25 42-48" fill="none" stroke="#f6c84c" stroke-width="13"/>
+<rect x="330" y="96" width="286" height="330" rx="10" fill="#fff"/><circle cx="386" cy="152" r="30" fill="#93c9e8"/><path d="M434 140h140M434 166h90" stroke="#212529" stroke-width="9"/>
+<path d="M356 208h234M356 278h234" stroke="#c9ced8" stroke-width="3"/><text x="356" y="254">NIF</text><path d="M430 245h150" stroke="#212529" stroke-width="9"/>
+<rect x="346" y="304" width="254" height="96" rx="8" fill="#71639e"/><text x="370" y="362" fill="#fff">Código nuevo</text>
+<path d="M130 334v18h196m-16-16l16 16-16 16" fill="none" stroke="#71639e" stroke-width="9"/><text x="142" y="396">su código</text></svg><figcaption>El campo que añadí para lo que envía Softrac.</figcaption></figure>
+      <div class="story">
+        <h4>El problema</h4><p>Una empresa de seguridad dejaba ContaPlus, pero seguía con Softrac, su programa de alarmas. Softrac marca a cada abonado con códigos, por ejemplo si la factura va a otra persona, y Odoo tenía que guardarlos.</p>
+        <h4>Cómo lo resolví</h4><p class="how">Creé un campo para esos códigos en la ficha del abonado y modifiqué la entrada de abonados para que los procese. También cambié la de tarifas, que llegaban en un formato nuevo.</p>
+      </div>
+      <dl>
+        <div><dt>Qué había que mover</dt><dd>La contabilidad de ContaPlus. Además, conectar Odoo con Softrac.</dd></div>
+        <div><dt>Con qué lo hice</dt><dd>Contabilidad: CSV e importador en Python. Softrac: API XML-RPC.</dd></div>
+        <div><dt>Cómo se comprobó</dt><dd>En una base de pruebas, con el equipo y el responsable técnico de Softrac.</dd></div>
+      </dl>
+      <details><summary>Más detalle</summary>
+        <ul class="notes">
+        <li><strong>El NIF y el IVA</strong> daban problemas. Al NIF le quité guiones y espacios. El código de IVA llegaba como número y Odoo lo trataba como texto: localicé el fallo y lo corrigió el equipo.</li>
+        <li><strong>Los errores</strong> de la sincronización quedan guardados en un módulo que desarrollé, para poder investigarlos.</li>
+        <li><strong>La contabilidad</strong> se cargó con un importador que ya existía. Lo cambié para que todos los códigos de cuenta quedaran con siete cifras.</li>
+        </ul>
+      </details>
+    </article>
+    <article class="case pink" id="sage">
+      <header><h3>Sage<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14 y 15</h3><p class="when">2021 - 2022</p></header>
+      <figure><svg class="draw" viewBox="0 84 640 392" role="img" aria-label="Una balanza inclinada: el debe suma 350 y el haber 305, así que el asiento queda en borrador">
+<path d="M320 92v290M240 386h160" stroke="#212529" stroke-width="12"/><path d="M120 168L520 108" stroke="#212529" stroke-width="12"/><circle cx="320" cy="138" r="17" fill="#212529"/>
+<path d="M120 168L52 290M120 168l68 122M520 108l-68 122M520 108l68 122" stroke="#212529" stroke-width="4"/>
+<path d="M34 290h172c0 46-38 76-86 76s-86-30-86-76z" fill="#71639e"/><path d="M434 230h172c0 46-38 76-86 76s-86-30-86-76z" fill="#71639e"/>
+<rect x="66" y="222" width="108" height="66" rx="8" fill="#f6c84c"/><text x="120" y="265" text-anchor="middle">350 €</text><rect x="472" y="176" width="96" height="52" rx="8" fill="#f6c84c"/><text x="520" y="212" text-anchor="middle">305 €</text>
+<text class="h" x="120" y="410" text-anchor="middle">Debe</text><text class="h" x="520" y="350" text-anchor="middle">Haber</text>
+<g transform="rotate(-6 320 440)"><rect x="236" y="410" width="168" height="54" rx="8" fill="#b3261e"/><text x="320" y="447" text-anchor="middle" fill="#fff">borrador</text></g></svg><figcaption>Un asiento que no cuadra se aparta, no se publica. Importes inventados.</figcaption></figure>
+      <div class="story">
+        <h4>El problema</h4><p>Tres migraciones, para tres clientes: dos a Odoo 14 y una a Odoo 15. Los ficheros llegaban con contactos repetidos, cuentas que no existían en Odoo y asientos en los que el debe y el haber no sumaban lo mismo.</p>
+        <h4>Cómo lo resolví</h4><p class="how">Corregí los ficheros, amplié los importadores y propuse al cliente qué cuenta usar cuando faltaba. En uno de los clientes dejé 25 asientos en borrador, con un filtro para encontrarlos.</p>
+      </div>
+      <dl>
+        <div><dt>Qué había que mover</dt><dd>Contactos, productos, contabilidad y activos, que son los bienes de la empresa. Uno de los clientes era un grupo de seis empresas.</dd></div>
+        <div><dt>Con qué lo hice</dt><dd>Excel exportado de Sage, pasado a CSV y cargado con módulos en Python, con el ORM de Odoo.</dd></div>
+        <div><dt>Cómo se comprobó</dt><dd>En el grupo de seis empresas, comparando las pérdidas y ganancias de Sage con las de Odoo. Se puso en marcha.</dd></div>
+      </dl>
+      <details><summary>Más detalle</summary>
+        <ul class="notes">
+        <li><strong>Las cuentas</strong> que no existían en Odoo se las señalé al cliente, con una alternativa para cada una. Por ejemplo, propuse llevar tres cuentas de acreedores a una sola.</li>
+        <li><strong>Los asientos</strong> que no cuadraban eran de un cliente cuyo importador de asientos desarrolló un compañero. El filtro lo hice yo.</li>
+        <li><strong>Los activos</strong> solo traían la amortización pendiente. Añadí al importador dos campos para leer del CSV la fecha de la primera amortización.</li>
+        <li><strong>Los duplicados</strong> eran de dos tipos. Con los NIF repetidos, el cliente me confirmó los correctos y corregí los ficheros. Con clientes y proveedores que compartían código, propuse distinguirlos con un prefijo.</li>
+        </ul>
+      </details>
+    </article>
+    <div class="two" id="otras">
+      <article><h3>Odoo 8<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 15</h3><p class="when">2022 - 2023</p><p>Desarrollé el paso de los contactos de tres empresas del mismo cliente a una sola. Si un dato fallaba, el contacto entero se quedaba fuera: revisé esos fallos, como provincias que faltaban, y repetí la carga.</p></article>
+      <article><h3>Otro programa<i class="ar" aria-hidden="true"></i><span class="vh"> a </span>Odoo 14</h3><p class="when">2021</p><p>Creé los módulos que cargan desde CSV los pedidos de compra, sus líneas y las facturas. Primero entra cada pedido y después sus líneas, los productos que lleva.</p></article>
+    </div>
+  </section>
+
+  <section class="case navy" id="educacion" aria-labelledby="t-edu">
+    <header><h2 id="t-edu">Una plataforma para alumnos y familias</h2></header>
+    <figure><svg class="draw" viewBox="0 46 640 364" role="img" aria-label="Marta, la madre, entra en el portal, elige a su hijo Leo y la plaza queda a nombre de Leo">
+<path d="M180 230C260 230 240 130 306 130M180 230C260 230 240 330 294 330" fill="none" stroke="#fff" stroke-width="7"/><path d="M180 230C260 230 240 130 306 130M394 130h50" fill="none" stroke="#f6c84c" stroke-width="10"/>
+<circle cx="110" cy="230" r="76" fill="#f08c6c"/><text x="110" y="240" text-anchor="middle">Marta</text><text class="w" x="110" y="348" text-anchor="middle">entra</text>
+<circle cx="350" cy="130" r="54" fill="#f6c84c"/><text x="350" y="140" text-anchor="middle">Leo</text><circle cx="350" cy="330" r="54" fill="none" stroke="#fff" stroke-width="5"/><text class="w" x="350" y="340" text-anchor="middle">Ona</text>
+<path d="M444 60h176v52a18 18 0 0 0 0 36v52H444v-52a18 18 0 0 0 0-36z" fill="#fff"/><text x="532" y="118" text-anchor="middle">Plaza</text><text x="532" y="156" text-anchor="middle" class="h">Leo</text>
+<path d="M532 212v40m-14-14l14 14 14-14" fill="none" stroke="#f6c84c" stroke-width="7"/><rect x="444" y="268" width="176" height="130" rx="10" fill="#fff"/><text x="462" y="312">Asistencia</text><rect x="462" y="336" width="38" height="38" rx="5" fill="#62c6a4"/><path d="M470 355l9 10 15-18" fill="none" stroke="#212529" stroke-width="5"/><text x="514" y="365">Leo</text></svg><figcaption>Ejemplo con nombres inventados.</figcaption></figure>
+    <div class="story">
+      <h3>El problema</h3><p>En el portal entra un familiar, pero quien se inscribe y asiste es su hijo.</p>
+      <h3>Cómo lo resolví</h3><p class="how">Añadí al formulario un desplegable con los hijos de ese usuario, y la plaza queda a nombre del que elige.</p>
+      <p>Es el portal de una entidad educativa, hecho en Odoo con OpenEduCat, un módulo para centros de enseñanza, y Odoo eLearning, el de cursos en línea. Trabajé con Python y JavaScript, más de 600 horas. Otras partes las hicieron compañeros.</p>
+    </div>
+    <ul class="notes">
+        <li><strong>Cursos:</strong> creé un módulo que lleva desde el menú a los cursos de Odoo eLearning y da acceso según el grupo del usuario. Está validado en el entorno de pruebas.</li>
+        <li><strong>Alumnos:</strong> adapté la importación para que cree al alumno y a sus contactos principal y secundario. También corregí fallos con direcciones y con móviles escritos con espacios.</li>
+        <li><strong>Asistencia:</strong> al inscribirse, el alumno se añade a la hoja de asistencia. Desarrollé también la página donde la familia la consulta. Los cambios van en un módulo aparte, sin tocar el original de OpenEduCat.</li>
+        <li><strong>Avisos:</strong> desarrollé los que recibe el personal responsable cuando alguien se inscribe, cancela o cambia sus datos.</li>
+      </ul>
+  </section>
+
+  <section class="method" id="metodo" aria-labelledby="t-met">
+    <h2 id="t-met">Cómo preparo una migración</h2>
+    <ol>
+      <li><h3>Pregunto antes de cargar</h3><p>Reviso los ficheros y pido lo que falta. En una migración desde Sage no venía el impuesto de cada movimiento, y pedí al cliente que lo añadiera.</p></li>
+      <li><h3>Cargo en orden</h3><p>Primero empresas y contactos, después lo que depende de ellos. Una tarea no puede llegar antes que su proyecto.</p></li>
+      <li><h3>Guardo la referencia de origen</h3><p>El número de ticket o el código de cliente me dicen qué registro es cada uno en los dos sistemas. En Zendesk evita importar dos veces el mismo ticket.</p></li>
+      <li><h3>Ensayo y aparto lo que falla</h3><p>Pruebo primero en mi ordenador y después en una copia de pruebas. Lo que no encaja queda aparte y a la vista, para poder corregirlo.</p></li>
+      <li><h3>Comparo con el origen</h3><p>Con el cliente y con los consultores de QubiQ: informes contables, registros que faltan y casos concretos.</p></li>
+      <li><h3>Preparo el día del cambio</h3><p>Al dejar Zendesk comprobamos que el correo entraba, creaba el ticket y se podía responder. El plan incluía mantener Zendesk activo dos días más.</p></li>
+    </ol>
+  </section>
+
+  <section class="links" id="integraciones" aria-labelledby="t-int">
+    <h2 id="t-int">Programas que he conectado con Odoo</h2>
+    <ul>
+      <li><h3 class="wire out"><span>Avant Manager</span><span class="line"><small>API REST</small></span><span class="vh"> recibe datos de </span><span>Odoo</span></h3><p>El programa donde el cliente gestiona sus proyectos y contactos, que Odoo mantiene al día. Cada respuesta daba una clave de acceso nueva, así que dos envíos a la vez fallaban. El equipo lo resolvió poniéndolos en cola. Yo desarrollé la pantalla para configurar la conexión, participé en el diagnóstico del fallo, ajusté los tiempos de espera y probé los envíos.</p></li>
+      <li><h3 class="wire both"><span>Dropbox</span><span class="line"><small>API</small></span><span class="vh"> intercambia archivos con </span><span>Odoo</span></h3><p>El cliente guarda en Dropbox los documentos de sus proyectos. Partí de un módulo que ya existía, pero solo mostraba una carpeta, la misma para todo Odoo. Lo extendí para que cada proyecto abra las suyas, con el identificador que envía Avant Manager, y se pueda navegar por ellas y subir archivos. También limité quién puede entrar en la carpeta técnica y traté los errores de acceso. Se puso en marcha.</p></li>
+      <li><h3 class="wire both"><span>B2Brouter</span><span class="line"><small>API REST</small></span><span class="vh"> intercambia datos con </span><span>Odoo</span></h3><p>Un servicio de factura electrónica. Desarrollé el envío: Odoo prepara la factura en XML o JSON, la envía y consulta las emitidas. También trabajé en la recepción, que descarga en Odoo cada factura recibida y se puso en marcha.</p></li>
+      <li><h3 class="wire in"><span>Magento</span><span class="line"><small>FastAPI</small></span><span class="vh"> envía datos a </span><span>Odoo</span></h3><p>Las tiendas en línea de tres marcas. Definí con su proveedor qué datos envían a Odoo los formularios comerciales y de asistencia, y qué responde Odoo. También cómo evitar duplicados: cada solicitud debe llevar un identificador y, si se repite, Odoo debe devolver el resultado anterior.</p></li>
+    </ul>
+    <p class="also"><strong>También:</strong> Softrac, el programa de alarmas, por XML-RPC. Clorian, con ficheros CSV de pedidos y facturas.</p>
+  </section>
+
+  <section class="more" id="proyectos" aria-labelledby="t-mas">
+    <h2 id="t-mas">Otros trabajos</h2>
+    <div>
+      <article><h3>Gestor de instancias de Odoo</h3><p>Una entidad sin ánimo de lucro tiene varias instancias, es decir, varias instalaciones de Odoo. Creé un módulo de Odoo para actualizarlas, hacer copias y controlar sus licencias desde un solo sitio, también varias a la vez. El módulo pide las tareas a Jenkins, el programa que las ejecuta. La parte de Jenkins no la hice yo. Se puso en marcha. Es el cliente al que más tiempo he dedicado: más de 3.000 horas desde 2021.</p></article>
+      <article><h3>Facturas con IA y n8n</h3><p>Un módulo de Odoo que lee con IA las facturas de proveedor en PDF y las compara con los albaranes de compra. Está preparado para conectarse por n8n, una herramienta de automatización. Yo no lo programé: preparé el entorno de pruebas, encontré un fallo de instalación, y validé y aprobé cuatro mejoras de un compañero, como la adaptación a Odoo 18.</p></article>
+      <article><h3>Tienda y TPV</h3><p>El TPV es la caja de la tienda. El cliente quería teclear en ella el precio final, con impuestos incluidos. Modifiqué el TPV de Odoo 18 con JavaScript: al teclear el precio final, calcula solo el precio sin impuestos, y lo mantiene aunque cambie la cantidad. La configuración de impuestos de Odoo no se toca. Se puso en marcha.</p></article>
+    </div>
+  </section>
+
+  <section class="path" id="trayectoria" aria-labelledby="t-tra">
+    <h2 id="t-tra">Trayectoria</h2>
+    <div class="path-grid">
+      <div>
+        <p class="job"><strong>QubiQ, Barcelona. Desde junio de 2021</strong><br>Ingeniero de software. Tech Lead del equipo durante 2 años y 9 meses.</p>
+        <dl class="years">
+          <dt>2021 - 2022</dt><dd>Migraciones desde Sage, ContaPlus, Dafwin y Excel, y el portal de la entidad educativa.</dd>
+          <dt>2023</dt><dd>Factura electrónica, modelos fiscales españoles y módulos de la comunidad OCA.</dd>
+          <dt>2024</dt><dd>Comienzo de la migración de Odoo 8 a 17, servicios con FastAPI y gestor de instancias de Odoo.</dd>
+          <dt>2025 - 2026</dt><dd>Migración de Zendesk, integración con Avant Manager y módulo para el TPV. También análisis, estimaciones y trato directo con clientes, y en un proyecto de integración fui el responsable técnico ante el cliente.</dd>
+        </dl>
+      </div>
+      <dl class="facts">
+        <dt>Lenguajes</dt><dd>Python, SQL, JavaScript, OWL, XML y CSS</dd>
+        <dt>Plataforma</dt><dd>Odoo 8 a 19, PostgreSQL, FastAPI, Docker, Linux, Git y GitLab</dd>
+        <dt>Calidad</dt><dd>Tests automatizados en Python, revisión de código, Runbot y Jenkins</dd>
+        <dt>Código abierto</dt><dd>27 contribuciones aceptadas en la comunidad de Odoo (OCA), 19 de ellas en <a href="https://github.com/OCA/l10n-spain">l10n-spain</a>, los módulos que adaptan Odoo a la normativa española. Están en <a href="https://github.com/polqubiq">mi GitHub de trabajo</a>.</dd>
+        <dt>Certificaciones</dt><dd>Certificación funcional de Odoo, versiones 19 y 16</dd>
+        <dt>Formación</dt><dd>Grado en Ingeniería Informática, Universitat Autònoma de Barcelona, 2016&nbsp;-&nbsp;2022</dd>
+        <dt>Idiomas</dt><dd>Español y catalán nativos, inglés profesional</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contacto">
+  <p class="big">Si quieres que hablemos, escríbeme.</p>
+  <a class="mail" href="mailto:polreigdev@gmail.com">polreigdev@<wbr>gmail.com</a>
+  <p class="who">Pol Reig Plazas, Barcelona. <a href="https://www.linkedin.com/in/pol-reig-plazas-30020a20a">LinkedIn</a> <a href="https://github.com/reigpol">GitHub</a></p>
+</footer>
+</body>
+</html>
